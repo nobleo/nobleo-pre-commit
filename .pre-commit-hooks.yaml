@@ -112,6 +112,24 @@
         ConstructorInitializerIndentWidth: 0,
         ContinuationIndentWidth: 2,
         DerivePointerAlignment: false,
+        SortIncludes: CaseInsensitive,
+        IncludeIsMainRegex: '([-_](test|regtest|unittest))?$',  # Main header ends up at priority 0
+        IncludeCategories: [
+          {
+            Regex: '^<[^>]+\.(hpp|hh|hxx|h\+\+)>$',
+            Priority: 3
+          }, {
+            Regex: '^<[a-z][a-z0-9_]*>$',
+            Priority: 2,
+            CaseSensitive: true,
+          }, {
+            Regex: '^<.*>$',
+            Priority: 1,
+          }, {
+            Regex: '.*',
+            Priority: 3
+          }
+        ],
         PointerAlignment: Middle,
         ReflowComments: false
       }
