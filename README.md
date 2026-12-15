@@ -101,7 +101,7 @@ definitions:
   steps:
     - step: &nobleo-prek
         name: Prek
-        image: nobleo/prek:0.4
+        image: nobleo/prek:0.6
         caches: [prek]
         script: [prek run --all-files --verbose --color always --show-diff-on-failure]
 
